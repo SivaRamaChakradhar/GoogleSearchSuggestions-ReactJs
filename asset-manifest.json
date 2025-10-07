@@ -1,0 +1,20 @@
+{
+  "files": {
+    "main.css": "/GoogleSearchSuggestions-ReactJs/static/css/main.b4b9323a.chunk.css",
+    "main.js": "/GoogleSearchSuggestions-ReactJs/static/js/main.9faa6ee6.chunk.js",
+    "main.js.map": "/GoogleSearchSuggestions-ReactJs/static/js/main.9faa6ee6.chunk.js.map",
+    "runtime-main.js": "/GoogleSearchSuggestions-ReactJs/static/js/runtime-main.d8a1dbf4.js",
+    "runtime-main.js.map": "/GoogleSearchSuggestions-ReactJs/static/js/runtime-main.d8a1dbf4.js.map",
+    "static/js/2.e88f4be2.chunk.js": "/GoogleSearchSuggestions-ReactJs/static/js/2.e88f4be2.chunk.js",
+    "static/js/2.e88f4be2.chunk.js.map": "/GoogleSearchSuggestions-ReactJs/static/js/2.e88f4be2.chunk.js.map",
+    "index.html": "/GoogleSearchSuggestions-ReactJs/index.html",
+    "static/css/main.b4b9323a.chunk.css.map": "/GoogleSearchSuggestions-ReactJs/static/css/main.b4b9323a.chunk.css.map",
+    "static/js/2.e88f4be2.chunk.js.LICENSE.txt": "/GoogleSearchSuggestions-ReactJs/static/js/2.e88f4be2.chunk.js.LICENSE.txt"
+  },
+  "entrypoints": [
+    "static/js/runtime-main.d8a1dbf4.js",
+    "static/js/2.e88f4be2.chunk.js",
+    "static/css/main.b4b9323a.chunk.css",
+    "static/js/main.9faa6ee6.chunk.js"
+  ]
+}

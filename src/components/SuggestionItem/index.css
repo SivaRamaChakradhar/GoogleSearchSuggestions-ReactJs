@@ -1,0 +1,17 @@
+/* Write your CSS here */
+.listContainer {
+  display: flex;
+  align-items: center;
+  margin-top: 15px;
+  justify-content: space-between;
+}
+img {
+  width: 30px;
+  cursor: pointer;
+  color: #64748b;
+}
+p {
+  color: #475569;
+  font-family: 'Roboto';
+  font-size: 18px;
+}
